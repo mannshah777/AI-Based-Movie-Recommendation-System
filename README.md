@@ -1,2 +1,2 @@
-Developed a web-based system that provides personalized recommendations by classifying genres from user mood and comparing movie description using cosine similarity.
+Built a movie recommendation system that uses a user’s mood to classify preferred genres and recommend movies by comparing their descriptions.
 Technologies: Python, Pandas, Scikit-learn, Logistic Regression, cosine similarity.
